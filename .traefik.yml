@@ -1,0 +1,12 @@
+displayName: Header Add
+type: middleware
+iconPath: .assets/icon.png
+
+import: github.com/thetechromancer/plugintest
+
+summary: '[Test] Add Request Header'
+
+testData:
+  Headers:
+    X-Test: test
+    X-URL: '{{URL}}'
